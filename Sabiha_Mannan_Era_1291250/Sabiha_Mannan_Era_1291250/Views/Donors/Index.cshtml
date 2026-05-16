@@ -1,0 +1,18 @@
+﻿@model IEnumerable<Sabiha_Mannan_Era_1291250.Models.Donor>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+    <div class="container mt-4">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                <h4 class="mb-0">Donor List</h4>
+                <a asp-controller="Donors" asp-action="Create" class="btn btn-primary">Create New Donor</a>
+            </div>
+        <div class="card-body">
+            @await Component.InvokeAsync("DonorList")
+        </div>
+        </div>
+    </div>
+

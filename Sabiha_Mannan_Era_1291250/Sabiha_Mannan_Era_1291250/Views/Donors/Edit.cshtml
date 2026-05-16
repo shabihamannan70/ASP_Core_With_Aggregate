@@ -1,0 +1,171 @@
+﻿@model Sabiha_Mannan_Era_1291250.Models.ViewModel.DonorVM
+
+@{
+    ViewData["Title"] = "Edit Donor";
+}
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-warning text-dark">
+            <h4 class="mb-0">Edit Donor & Donations</h4>
+        </div>
+        <div class="card-body">
+            <form asp-action="Edit" method="post" enctype="multipart/form-data">
+                @Html.AntiForgeryToken()
+
+                <input type="hidden" asp-for="DonorId" />
+                <input type="hidden" asp-for="Image" />
+
+                <div class="row">
+                    <div class="col-md-6 border-end">
+                        <h5 class="text-secondary border-bottom pb-2">Donor Information</h5>
+                        <div class="mb-3">
+                            <label asp-for="DonorName" class="form-label"></label>
+                            <input asp-for="DonorName" class="form-control" />
+                            <span asp-validation-for="DonorName" class="text-danger"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label"></label>
+                            <input asp-for="Email" class="form-control" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Phone" class="form-label"></label>
+                            <input asp-for="Phone" class="form-control" />
+                            <span asp-validation-for="Phone" class="text-danger"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="PictureFile" class="form-label">Update Image (Optional)</label>
+                            <input asp-for="PictureFile" type="file" id="imageInput" class="form-control" accept="image/*" />
+                            <div class="mt-2">
+                                <img id="imagePreview" src="~/images/@Model.Image" alt="Preview"
+                                     style="width:100px; height:100px; border-radius:5px; object-fit:cover; border:1px solid #ddd;"
+                                     onerror="this.src='/images/no-image.jpg'" />
+                            </div>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input asp-for="IsMember" class="form-check-input" type="checkbox">
+                            <label asp-for="IsMember" class="form-check-label">Registered Member?</label>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <h5 class="text-secondary border-bottom pb-2 d-flex justify-content-between align-items-center">
+                            Donations List
+                            <button type="button" id="addRow" class="btn btn-sm btn-outline-success">Add More</button>
+                        </h5>
+
+                        <div id="donation-container" style="max-height: 350px; overflow-y: auto;">
+                            @for( int i = 0 ; i < Model.Donations.Count ; i++ )
+                            {
+                                <div class="row mb-2 donation-row border p-2 rounded mx-0">
+                                    <div class="col-md-6">
+                                        <label class="small">Amount</label>
+                                        <input name="Donations[@i].Amount" value="@Model.Donations[i].Amount" class="form-control amount-field" type="number" step="0.01" required />
+                                    </div>
+                                    <div class="col-md-5">
+                                        <label class="small">Date</label>
+                                        <input name="Donations[@i].DonationDate" value="@Model.Donations[i].DonationDate.ToString("yyyy-MM-dd")" class="form-control" type="date" required />
+                                    </div>
+                                    <div class="col-md-1 d-flex align-items-end px-1">
+                                        <button type="button" class="btn btn-danger btn-sm remove-row">×</button>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+
+                        <div class="mt-3 p-2 bg-light border rounded d-flex justify-content-between">
+                            <span class="fw-bold">Total Donation:</span>
+                            <span id="totalDonation" class="text-success fw-bold">0.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4 border-top pt-3 text-end">
+                    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                    <button type="submit" class="btn btn-warning px-4 fw-bold">Update Donor</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            let rowCount = @Model.Donations.Count;
+
+            // Image Preview
+            $("#imageInput").change(function () {
+                const file = this.files[0];
+                if (file) {
+                    let reader = new FileReader();
+                    reader.onload = function (e) {
+                        $('#imagePreview').attr('src', e.target.result);
+                    }
+                    reader.readAsDataURL(file);
+                }
+            });
+
+            // Calculate Total
+            function calculateTotal() {
+                let total = 0;
+                $(".amount-field").each(function () {
+                    let val = parseFloat($(this).val());
+                    if (!isNaN(val)) total += val;
+                });
+                $("#totalDonation").text(total.toFixed(2));
+            }
+
+            $(document).on('input', '.amount-field', calculateTotal);
+
+            // Add Row
+            $("#addRow").click(function () {
+                let html = `
+                    <div class="row mb-2 donation-row border p-2 rounded mx-0">
+                        <div class="col-md-6">
+                            <label class="small">Amount</label>
+                            <input name="Donations[${rowCount}].Amount" class="form-control amount-field" type="number" step="0.01" required />
+                        </div>
+                        <div class="col-md-5">
+                            <label class="small">Date</label>
+                            <input name="Donations[${rowCount}].DonationDate" class="form-control" type="date" value='@DateTime.Today.ToString("yyyy-MM-dd")' />
+                        </div>
+                        <div class="col-md-1 d-flex align-items-end px-1">
+                            <button type="button" class="btn btn-danger btn-sm remove-row">×</button>
+                        </div>
+                    </div>`;
+                $("#donation-container").append(html);
+                rowCount++;
+                calculateTotal();
+            });
+
+            // Remove Row
+            $(document).on('click', '.remove-row', function () {
+                $(this).closest('.donation-row').remove();
+                reIndexRows();
+                calculateTotal();
+            });
+
+            function reIndexRows() {
+                let currentIdx = 0;
+                $(".donation-row").each(function () {
+                    $(this).find('input').each(function () {
+                        let name = $(this).attr('name');
+                        if (name) {
+                            let newName = name.replace(/\[\d+\]/, `[${currentIdx}]`);
+                            $(this).attr('name', newName);
+                        }
+                    });
+                    currentIdx++;
+                });
+                rowCount = currentIdx;
+            }
+
+            calculateTotal(); // Initial call
+        });
+    </script>
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

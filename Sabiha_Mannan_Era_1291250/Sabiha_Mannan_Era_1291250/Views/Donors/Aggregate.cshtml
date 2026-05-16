@@ -1,0 +1,66 @@
+﻿@model dynamic
+
+@{
+    ViewData["Title"] = "Daily Aggregate Search";
+}
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
+            <h4 class="mb-0">Donation Analytics</h4>
+
+            <form asp-action="Aggregate" method="get" class="d-flex gap-2">
+                <input type="date" name="searchDate" value="@ViewBag.SelectedDate" class="form-control form-control-sm" />
+                <button type="submit" class="btn btn-primary btn-sm">Search</button>
+            </form>
+        </div>
+
+        <div class="card-body">
+            @if( Model != null )
+            {
+                <h5 class="text-secondary mb-3 text-center border-bottom pb-2">
+                    Summary for: <span class="text-primary">@Model.Date.ToString("dd MMMM, yyyy")</span>
+                </h5>
+
+                <table class="table table-bordered shadow-sm">
+                    <thead class="table-light text-center">
+                        <tr>
+                            <th>Metric Name</th>
+                            <th>Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold">Total Donors </td>
+                            <td class="text-center"><span class="badge bg-info text-dark fs-6">@Model.DonorCount</span></td>
+                        </tr>
+                        
+                        <tr>
+                            <td class="fw-bold text-danger">Minimum Donation</td>
+                            <td class="text-end">@Model.MinAmount.ToString("C2")</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-success">Maximum Donation</td>
+                            <td class="text-end">@Model.MaxAmount.ToString("C2")</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-warning">Average Donation</td>
+                            <td class="text-end">@Model.AverageAmount.ToString("C2")</td>
+                        </tr>
+                        <tr class="table-primary">
+                            <td class="fw-bold text-dark fs-5">Total Collection</td>
+                            <td class="text-end fw-bold fs-5 text-primary">@Model.TotalSum.ToString("C2")</td>
+                        </tr>
+                    </tbody>
+                </table>
+            }
+            else
+            {
+                <div class="alert alert-warning text-center">
+                    No donations found for the date: <strong>@ViewBag.SelectedDate</strong>
+                </div>
+            }
+        </div>
+       
+    </div>
+</div>

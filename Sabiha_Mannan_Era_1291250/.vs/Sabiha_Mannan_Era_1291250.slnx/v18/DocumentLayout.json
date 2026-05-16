@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|d:\\era (1291250)\\core_api\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|solutionrelative:sabiha_mannan_era_1291250\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|d:\\era (1291250)\\core_api\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\models\\viewmodel\\donorvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|solutionrelative:sabiha_mannan_era_1291250\\models\\viewmodel\\donorvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|d:\\era (1291250)\\core_api\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|solutionrelative:sabiha_mannan_era_1291250\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|d:\\era (1291250)\\core_api\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\controllers\\donorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|solutionrelative:sabiha_mannan_era_1291250\\controllers\\donorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|d:\\era (1291250)\\core_api\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\views\\shared\\components\\donorlist\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|solutionrelative:sabiha_mannan_era_1291250\\views\\shared\\components\\donorlist\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|d:\\era (1291250)\\core_api\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\viewcomponents\\donorlistviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|solutionrelative:sabiha_mannan_era_1291250\\viewcomponents\\donorlistviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|d:\\era (1291250)\\core_api\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|solutionrelative:sabiha_mannan_era_1291250\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|d:\\era (1291250)\\core_api\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\views\\donors\\aggregate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|solutionrelative:sabiha_mannan_era_1291250\\views\\donors\\aggregate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|d:\\era (1291250)\\core_api\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\views\\donors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|solutionrelative:sabiha_mannan_era_1291250\\views\\donors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|d:\\era (1291250)\\core_api\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|solutionrelative:sabiha_mannan_era_1291250\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|d:\\era (1291250)\\core_api\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\sabiha_mannan_era_1291250\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DE4A81-E6F1-749F-F45B-99EC62785111}|Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250.csproj|solutionrelative:sabiha_mannan_era_1291250\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DonorListViewComponent.cs",
+              "DocumentMoniker": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\ViewComponents\\DonorListViewComponent.cs",
+              "RelativeDocumentMoniker": "Sabiha_Mannan_Era_1291250\\ViewComponents\\DonorListViewComponent.cs",
+              "ToolTip": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\ViewComponents\\DonorListViewComponent.cs",
+              "RelativeToolTip": "Sabiha_Mannan_Era_1291250\\ViewComponents\\DonorListViewComponent.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T17:09:05.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DonorsController.cs",
+              "DocumentMoniker": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Controllers\\DonorsController.cs",
+              "RelativeDocumentMoniker": "Sabiha_Mannan_Era_1291250\\Controllers\\DonorsController.cs",
+              "ToolTip": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Controllers\\DonorsController.cs",
+              "RelativeToolTip": "Sabiha_Mannan_Era_1291250\\Controllers\\DonorsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwMwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T09:41:11.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DonorVM.cs",
+              "DocumentMoniker": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Models\\ViewModel\\DonorVM.cs",
+              "RelativeDocumentMoniker": "Sabiha_Mannan_Era_1291250\\Models\\ViewModel\\DonorVM.cs",
+              "ToolTip": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Models\\ViewModel\\DonorVM.cs",
+              "RelativeToolTip": "Sabiha_Mannan_Era_1291250\\Models\\ViewModel\\DonorVM.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAkwC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T09:22:37.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbModels.cs",
+              "DocumentMoniker": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Models\\DbModels.cs",
+              "RelativeDocumentMoniker": "Sabiha_Mannan_Era_1291250\\Models\\DbModels.cs",
+              "ToolTip": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Models\\DbModels.cs",
+              "RelativeToolTip": "Sabiha_Mannan_Era_1291250\\Models\\DbModels.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA0wCoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T08:52:51.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Views\\Donors\\Index.cshtml",
+              "RelativeDocumentMoniker": "Sabiha_Mannan_Era_1291250\\Views\\Donors\\Index.cshtml",
+              "ToolTip": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Views\\Donors\\Index.cshtml",
+              "RelativeToolTip": "Sabiha_Mannan_Era_1291250\\Views\\Donors\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-01T17:11:59.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Sabiha_Mannan_Era_1291250\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Sabiha_Mannan_Era_1291250\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-01T13:52:06.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Views\\Shared\\Components\\DonorList\\Default.cshtml",
+              "RelativeDocumentMoniker": "Sabiha_Mannan_Era_1291250\\Views\\Shared\\Components\\DonorList\\Default.cshtml",
+              "ToolTip": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Views\\Shared\\Components\\DonorList\\Default.cshtml",
+              "RelativeToolTip": "Sabiha_Mannan_Era_1291250\\Views\\Shared\\Components\\DonorList\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-01T17:11:29.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Sabiha_Mannan_Era_1291250\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Sabiha_Mannan_Era_1291250\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T17:27:19.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Aggregate.cshtml",
+              "DocumentMoniker": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Views\\Donors\\Aggregate.cshtml",
+              "RelativeDocumentMoniker": "Sabiha_Mannan_Era_1291250\\Views\\Donors\\Aggregate.cshtml",
+              "ToolTip": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Views\\Donors\\Aggregate.cshtml",
+              "RelativeToolTip": "Sabiha_Mannan_Era_1291250\\Views\\Donors\\Aggregate.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAIBJwCEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-01T13:51:28.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\appsettings.json",
+              "RelativeDocumentMoniker": "Sabiha_Mannan_Era_1291250\\appsettings.json",
+              "ToolTip": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\appsettings.json",
+              "RelativeToolTip": "Sabiha_Mannan_Era_1291250\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-01T17:00:41.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Program.cs",
+              "RelativeDocumentMoniker": "Sabiha_Mannan_Era_1291250\\Program.cs",
+              "ToolTip": "D:\\ERA (1291250)\\Core_API\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Sabiha_Mannan_Era_1291250\\Program.cs",
+              "RelativeToolTip": "Sabiha_Mannan_Era_1291250\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T17:00:35.905Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
